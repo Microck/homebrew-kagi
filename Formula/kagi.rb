@@ -1,30 +1,30 @@
 class Kagi < Formula
   desc "Agent-native Rust CLI for Kagi subscribers with JSON-first output"
   homepage "https://github.com/Microck/kagi-cli"
-  version "0.24.1"
+  version "0.24.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Microck/kagi-cli/releases/download/v0.24.1/kagi-v0.24.1-aarch64-apple-darwin.tar.gz"
-      sha256 "37a14fa27ec9f1edaa722721d40c4abd3fbe4d18b717a024fb6b877630fd8c4a"
+      url "https://github.com/Microck/kagi-cli/releases/download/v0.24.2/kagi-v0.24.2-aarch64-apple-darwin.tar.gz"
+      sha256 "bf570af343c53f9d44b7eaeda58cfdadb2023aa2dde8b5a264250a47e1d1c374"
     end
 
     if Hardware::CPU.intel?
-      url "https://github.com/Microck/kagi-cli/releases/download/v0.24.1/kagi-v0.24.1-x86_64-apple-darwin.tar.gz"
-      sha256 "ab16413b2d3f3216a424ecd0e716050f55cffa446805a18998d53fade9db3fd8"
+      url "https://github.com/Microck/kagi-cli/releases/download/v0.24.2/kagi-v0.24.2-x86_64-apple-darwin.tar.gz"
+      sha256 "4c7effea916f87494e7edc3d60477db3785a98fdc162d561dbee42fedb774017"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Microck/kagi-cli/releases/download/v0.24.1/kagi-v0.24.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2ce224ac2396dafb152bd48a7bac05b2bdfd97646a692e65dd87129317324ce9"
+      url "https://github.com/Microck/kagi-cli/releases/download/v0.24.2/kagi-v0.24.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ca65198d5505def5b525e9856e37a3544d22e93c4c0803571af3714e0156b165"
     end
 
     if Hardware::CPU.intel?
-      url "https://github.com/Microck/kagi-cli/releases/download/v0.24.1/kagi-v0.24.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cc2dc7e45d965ee14bc8f38672c2e095084443264ef2e5682de47d68fa001886"
+      url "https://github.com/Microck/kagi-cli/releases/download/v0.24.2/kagi-v0.24.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "73dc3c047398a08660207caeb5c5062dcf61e28906e769c951080c68db226d37"
     end
   end
 
