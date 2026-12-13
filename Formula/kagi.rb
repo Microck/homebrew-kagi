@@ -1,35 +1,36 @@
 class Kagi < Formula
   desc "Agent-native Rust CLI for Kagi subscribers with JSON-first output"
   homepage "https://github.com/Microck/kagi-cli"
-  version "0.25.0"
+  version "0.25.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Microck/kagi-cli/releases/download/v0.25.0/kagi-v0.25.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f81140c9716e8586637fb3cfadbcdd8c11b6a0fc05c6895bd8fcc29f16bc6c66"
+      url "https://github.com/Microck/kagi-cli/releases/download/v0.25.1/kagi-v0.25.1-aarch64-apple-darwin.tar.gz"
+      sha256 "6b3c2317ad5ed2cacab0ab83782a747b4a1361816431b26d54a004fc53f96205"
     end
 
     if Hardware::CPU.intel?
-      url "https://github.com/Microck/kagi-cli/releases/download/v0.25.0/kagi-v0.25.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f0a28a936b5e2dd1a86b315994521d66a9d64bc1fe50751cd8b27b4be22a4261"
+      url "https://github.com/Microck/kagi-cli/releases/download/v0.25.1/kagi-v0.25.1-x86_64-apple-darwin.tar.gz"
+      sha256 "97a3f44583a781ff0cae075052097987e511d31f7c07dbfaf785c2cfe1739164"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Microck/kagi-cli/releases/download/v0.25.0/kagi-v0.25.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2e98cbff79d642d01df6715ca49a2e2e6effefb2ff83c28fcf9a8083d0e4599d"
+      url "https://github.com/Microck/kagi-cli/releases/download/v0.25.1/kagi-v0.25.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1b58ca1e79430e64f362ad24118950c13006ed8257221ad021ea66d80065946a"
     end
 
     if Hardware::CPU.intel?
-      url "https://github.com/Microck/kagi-cli/releases/download/v0.25.0/kagi-v0.25.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "99ecbc041a1e1163b1fab8212ecb193fb6d75ff0229cb5f7f571fb29ef5fb8be"
+      url "https://github.com/Microck/kagi-cli/releases/download/v0.25.1/kagi-v0.25.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "89d1da23a183d88c97de745f7f907b800c72b11e8f2a2fae668aed59d68eb110"
     end
   end
 
   def install
     bin.install "kagi"
+    generate_completions_from_executable(bin/"kagi", "completion", "generate")
   end
 
   test do
